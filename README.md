@@ -1,4 +1,5 @@
 # Sort_Savant
+![CI](https://github.com/realMNohgee/Sort_Savant/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Advanced line sorting CLI — natural, version, date, numeric, unique.**
 
